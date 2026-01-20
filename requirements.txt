@@ -1,0 +1,32 @@
+# FlockWatch AI - Poultry Yield & Behavior Analytics
+# Dependencies for Computer Vision, ML, and Production Deployment
+
+# Deep Learning & Computer Vision
+torch>=2.0.0
+torchvision>=0.15.0
+ultralytics>=8.0.0          # YOLOv8 for detection & segmentation
+opencv-python-headless>=4.8.0
+albumentations>=1.3.0       # Advanced image augmentation
+
+# ONNX for Edge Deployment
+onnx>=1.14.0
+onnxruntime>=1.15.0
+
+# Machine Learning & Analytics
+scikit-learn>=1.3.0
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.11.0
+
+# Dashboard & Visualization
+streamlit>=1.28.0
+plotly>=5.17.0
+
+# Utilities
+tqdm>=4.66.0
+pyyaml>=6.0
+requests>=2.31.0
+Pillow>=10.0.0
+
+# Testing
+pytest>=7.4.0
